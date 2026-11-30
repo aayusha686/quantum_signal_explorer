@@ -18,5 +18,6 @@ AerSimulator - runs ideal and noisy circuit simulation.
 NoiseModel/Depolarizing-error - defines the simulated gate-noise model.
 shots = 1000 - repeats measurement to produce counts.
 
- Conclusion
+Conclusion 
+Quantum Signal Explorer shows a begineer-level project:encode a simple input , measure it repeatedly,simulate an ideal circuit,introduce noise model and compare outcomes which helps me learn about quantum concept with codes and understating role and limitation of simulation.
  
